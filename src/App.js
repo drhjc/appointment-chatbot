@@ -107,7 +107,7 @@ export default function SchedulingChatbot() {
 
     // 2️⃣ Explicit booking intent or yes
     if (wantsToSchedule(text) || text.toLowerCase().startsWith("y")) {
-      botReply("Before booking, please confirm your Microsoft 365 timezone.");
+      botReply("Before booking, please confirm your Microsoft 365 timezone is set to Eastern time.");
       setStep("timezone");
       return;
     }
